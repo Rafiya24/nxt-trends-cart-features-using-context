@@ -1,0 +1,25 @@
+/* Write your CSS here */
+.summary-head {
+  font-size: 30px;
+  font-family: roboto;
+  color: #616e7c;
+}
+.span-element {
+  font-size: 35px;
+  font-family: roboto;
+  color: #171f46;
+}
+.summary-para {
+  font-size: 25px;
+  font-family: roboto;
+  color: #616e7c;
+}
+.summart-btn {
+  height: 30px;
+  width: 100px;
+  padding: 3px;
+  background-color: #0b69ff;
+  border: none;
+  color: #ffffff;
+  border-radius: 4px;
+}
